@@ -1,0 +1,1 @@
+import type{Config}from'tailwindcss';export default{content:['./app/**/*.{ts,tsx}','./components/**/*.{ts,tsx}','./data/**/*.{ts,tsx}'],theme:{extend:{colors:{ink:'#2d211b',cream:'#f6efe5',brand:'#8a4d2e'},fontFamily:{serif:['Georgia','Cambria','serif']},boxShadow:{soft:'0 12px 35px rgba(68,43,30,.10)'}}},plugins:[]}satisfies Config;

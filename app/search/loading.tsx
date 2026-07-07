@@ -1,0 +1,1 @@
+import{ProductGridSkeleton}from'@/components/skeletons';export default function Loading(){return <main className="container py-12"><div className="mb-10 h-16 max-w-2xl animate-pulse rounded-xl bg-stone-200"/><ProductGridSkeleton/></main>}

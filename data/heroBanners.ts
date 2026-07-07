@@ -1,0 +1,1 @@
+export const heroBanners=[{image:'/images/banners/banner-1.png',alt:'Premium amber candle in a cozy room',position:'center'},{image:'/images/banners/banner-2.png',alt:'Home fragrance candle with lavender and herbs',position:'center right'},{image:'/images/banners/banner-3.png',alt:'Fresh blue candles with sea glass and linens',position:'center right'}];
